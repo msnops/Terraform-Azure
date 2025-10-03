@@ -4,6 +4,9 @@ resource "azurerm_resource_group" "rg" {
 }
 
 resource "azurerm_resource_group" "test" {
-  name     = "test"
+  name     = "Test"
   location = var.location
+  tags = {
+    "Environment": "Development"
+  }
 }
