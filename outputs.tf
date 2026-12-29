@@ -28,5 +28,9 @@ output "function_app_name" {
 }
 
 output "function_url" {
-  value = "${var.floci_endpoint}/api/${var.function_app_name}/hello"
+  value = "${var.floci_azure_endpoint}/api/${var.function_app_name}/hello"
+}
+
+output "aws_eks_clusters" {
+  value = { for name, c in aws_eks_cluster.this : name => c.endpoint }
 }

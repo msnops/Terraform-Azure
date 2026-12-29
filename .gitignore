@@ -18,10 +18,6 @@ override.tf.json
 *_override.tf
 *_override.tf.json
 
-# Local certificates
-*.crt
-*.pem
-*.key
 
 # Function deployment packages
 function.zip

@@ -1,5 +1,5 @@
 locals {
-  functions_base = "${var.floci_endpoint}/devstoreaccount1-functions"
+  functions_base = "${var.floci_azure_endpoint}/devstoreaccount1-functions"
 }
 
 resource "azurerm_resource_group" "rg_floci" {
